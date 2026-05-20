@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.deepspace.sleepmonitor.presentation.home.HomeFragment"
+        android:label="@string/nav_home" />
+
+    <fragment
+        android:id="@+id/analysisFragment"
+        android:name="com.deepspace.sleepmonitor.presentation.analysis.AnalysisFragment"
+        android:label="@string/nav_analysis" />
+
+    <fragment
+        android:id="@+id/alarmFragment"
+        android:name="com.deepspace.sleepmonitor.presentation.alarm.AlarmFragment"
+        android:label="@string/nav_alarm" />
+
+    <fragment
+        android:id="@+id/soundFragment"
+        android:name="com.deepspace.sleepmonitor.presentation.sound.SoundFragment"
+        android:label="@string/nav_sound" />
+
+    <fragment
+        android:id="@+id/challengeFragment"
+        android:name="com.deepspace.sleepmonitor.presentation.challenge.ChallengeFragment"
+        android:label="@string/nav_challenge" />
+
+</navigation>

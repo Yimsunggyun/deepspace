@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0A0E27</color>
+    <color name="bg_secondary">#141836</color>
+    <color name="bg_surface">#1A1F40</color>
+    <color name="bg_card">#1E2347</color>
+    <color name="accent_primary">#818CF8</color>
+    <color name="accent_dark">#4C5FD5</color>
+    <color name="accent_purple">#A78BFA</color>
+    <color name="accent_cyan">#38BDF8</color>
+    <color name="color_deep_sleep">#818CF8</color>
+    <color name="color_light_sleep">#38BDF8</color>
+    <color name="color_awake">#FBBF24</color>
+    <color name="color_snoring">#F87171</color>
+    <color name="color_success">#34D399</color>
+    <color name="color_streak">#FBBF24</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="text_hint">#4B5280</color>
+    <color name="text_border">#2A2F5A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

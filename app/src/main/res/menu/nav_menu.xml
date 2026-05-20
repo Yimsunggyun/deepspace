@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:title="@string/nav_home"
+        android:icon="@android:drawable/ic_menu_today" />
+
+    <item
+        android:id="@+id/analysisFragment"
+        android:title="@string/nav_analysis"
+        android:icon="@android:drawable/ic_menu_recent_history" />
+
+    <item
+        android:id="@+id/alarmFragment"
+        android:title="@string/nav_alarm"
+        android:icon="@android:drawable/ic_lock_idle_alarm" />
+
+    <item
+        android:id="@+id/soundFragment"
+        android:title="@string/nav_sound"
+        android:icon="@android:drawable/ic_btn_speak_now" />
+
+    <item
+        android:id="@+id/challengeFragment"
+        android:title="@string/nav_challenge"
+        android:icon="@android:drawable/btn_star" />
+
+</menu>

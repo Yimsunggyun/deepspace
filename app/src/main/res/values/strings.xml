@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SleepMonitor</string>
+    <string name="nav_home">홈</string>
+    <string name="nav_analysis">분석</string>
+    <string name="nav_alarm">알람</string>
+    <string name="nav_sound">사운드</string>
+    <string name="nav_challenge">챌린지</string>
+</resources>
